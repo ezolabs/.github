@@ -23,17 +23,17 @@ We unlock the gains of AI inside your company: custom AI apps, fine-tuned models
 EZO Labs Security reports vulnerabilities upstream and follows each one through coordinated disclosure. Maintainers publish the advisory and credit [superbot-helper](https://github.com/superbot-helper), the account our reports are filed from, as reporter or, where marked, as analyst.
 
 <p align="center">
-  <img src="https://img.shields.io/badge/82%20credited%20advisories-3b6ef6?style=flat" alt="82 credited advisories" height="28">&nbsp;
-  <img src="https://img.shields.io/badge/highest%20severity%20critical%209.8-e5534b?style=flat" alt="highest severity critical 9.8" height="28">&nbsp;
+  <img src="https://img.shields.io/badge/103%20credited%20advisories-3b6ef6?style=flat" alt="103 credited advisories" height="28">&nbsp;
+  <img src="https://img.shields.io/badge/highest%20severity%20critical%209.9-e5534b?style=flat" alt="highest severity critical 9.9" height="28">&nbsp;
   <a href="https://ezolabs.net/security"><img src="https://img.shields.io/badge/security%20page-30363d?style=flat" alt="security page" height="28"></a>
 </p>
 
 | Severity | Advisory | Project | What it was | Fixed in |
 | --- | --- | --- | --- | --- |
+| ![critical 9.9](https://img.shields.io/badge/critical%209.9-e5534b?style=flat) | [GHSA-fjjp-jph9-cx39](https://github.com/gameap/gameap/security/advisories/GHSA-fjjp-jph9-cx39) | [gameap/gameap](https://github.com/gameap/gameap)<br><sub><code>github.com/gameap/daemon</code>, <code>github.com/gameap/gameap</code></sub> | The node daemon ran a `gdaemon_after_install.sh` found in a game server's own directory as root, so a panel user who could write that server's files ran commands as root on the node | 4.2.0 / 4.5.10 |
 | ![critical 9.8](https://img.shields.io/badge/critical%209.8-e5534b?style=flat) | [GHSA-r36v-wm3p-29q6](https://github.com/meeting-room-booking-system/mrbs-code/security/advisories/GHSA-r36v-wm3p-29q6) | [meeting-room-booking-system/mrbs-code](https://github.com/meeting-room-booking-system/mrbs-code)<br><sub><code>mrbs-code</code></sub> | With the Netware authentication type, the login username reached a shell command line unescaped, so a visitor with no account could run commands on the server | 1.13.2 |
 | ![critical 9.8](https://img.shields.io/badge/critical%209.8-e5534b?style=flat) | [GHSA-p66m-wwm8-j346](https://github.com/ChangemakerStudios/Papercut-SMTP/security/advisories/GHSA-p66m-wwm8-j346) | [ChangemakerStudios/Papercut-SMTP](https://github.com/ChangemakerStudios/Papercut-SMTP)<br><sub><code>papercut-smtp</code></sub> | A caller with no account can store an Invoke Process rule through the rules API, and the next message makes the service start a program the caller chooses | 8.1.1 |
 | ![critical 9.8](https://img.shields.io/badge/critical%209.8-e5534b?style=flat) | [GHSA-h924-jfhp-9vjr](https://github.com/christianhelle/refitter/security/advisories/GHSA-h924-jfhp-9vjr) | [christianhelle/refitter](https://github.com/christianhelle/refitter)<br><sub><code>Refitter</code>, <code>Refitter.Core</code>, <code>Refitter.MSBuild</code>, <code>Refitter.SourceGenerator</code></sub> | Schema property names, discriminator fields, defaults and enum values are emitted into C# literals unescaped | 2.4.1 |
-| ![critical 9.4](https://img.shields.io/badge/critical%209.4-e5534b?style=flat) | [GHSA-mwmx-rgj6-f8mc](https://github.com/Privasys/identity-platform/security/advisories/GHSA-mwmx-rgj6-f8mc) | [Privasys/identity-platform](https://github.com/Privasys/identity-platform)<br><sub><code>identity-platform-idp</code></sub> | A pending sign-in session could be completed as any account the request names | 0.3.105 |
 
 <!-- cve records:begin -->
 **CVE records.** CVE ids assigned to findings we reported:
